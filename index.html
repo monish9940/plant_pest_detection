@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LeafLens AI is an AI-powered crop disease and pest detection platform. Smart Agriculture Intelligence.">
+  <title>LeafLens AI – Smart Agriculture Intelligence</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Chart.js and Lucide Icons via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="nav-container">
+      <a href="#/landing" class="logo" id="nav-logo">
+        <div class="logo-icon">
+          <i data-lucide="eye" style="stroke: #040d12; width: 22px; height: 22px;"></i>
+        </div>
+        <div class="logo-text">LEAFLENS AI</div>
+      </a>
+      
+      <!-- Collapsible Main Links -->
+      <ul class="nav-links" id="main-nav-links">
+        <li><a href="#/landing" class="nav-link active" id="link-landing"><i data-lucide="home"></i> Home</a></li>
+        <li><a href="#/dashboard" class="nav-link" id="link-dashboard"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+        <li><a href="#/detect" class="nav-link" id="link-detect"><i data-lucide="scan"></i> Scan Leaf</a></li>
+        <li><a href="#/history" class="nav-link" id="link-history"><i data-lucide="history"></i> History</a></li>
+        <li><a href="#/analytics" class="nav-link" id="link-analytics"><i data-lucide="line-chart"></i> Analytics</a></li>
+        <li><a href="#/admin" class="nav-link" id="link-admin"><i data-lucide="shield-check"></i> Admin</a></li>
+        <li><a href="#/tech" class="nav-link" id="link-tech"><i data-lucide="cpu"></i> Quantum Tech</a></li>
+      </ul>
+      
+      <!-- Right Side Actions & Profile -->
+      <div class="nav-right">
+        <button class="icon-btn" id="notif-toggle-btn" aria-label="Open notifications">
+          <i data-lucide="bell"></i>
+          <span class="notification-badge" id="notif-badge"></span>
+        </button>
+        
+        <div class="user-profile" id="user-profile-menu">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100" alt="User Profile" class="user-avatar" id="user-avatar-img">
+          <span id="user-display-name" style="font-weight: 500; font-size: 0.9rem; display: none;">Dr. V. Selvaraj</span>
+          <a href="#/login" class="btn btn-secondary" id="login-nav-btn" style="padding: 6px 16px; font-size: 0.8rem;">Login</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Notification Drawer -->
+  <div class="notification-panel" id="notification-drawer">
+    <div class="notif-header">
+      <span>Quantum Alerts</span>
+      <button class="icon-btn" id="notif-close-btn" style="width: 24px; height: 24px;"><i data-lucide="x" style="width: 14px; height: 14px;"></i></button>
+    </div>
+    <div class="notif-list" id="notif-list-container">
+      <div class="notif-item unread">
+        <strong>High Risk Alert: Late Blight</strong>
+        <p>Weather conditions favor spores spread in Sector B. Check Potato crops.</p>
+        <small style="color: var(--text-muted);">2 hours ago</small>
+      </div>
+      <div class="notif-item">
+        <strong>Report Generated</strong>
+        <p>Scanning report #QV-2026-9041 is available.</p>
+        <small style="color: var(--text-muted);">Yesterday</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEW 1: LANDING PAGE -->
+  <section class="view-section active" id="landing-view">
+    <div class="hero-section">
+      <div class="hero-left">
+        <h1 class="glow-text">AI-Powered Quantum Vision for Early Pest & Disease Detection</h1>
+        <p>Optimize agricultural health, maximize crop yield, and secure food production. We combine quantum feature mapping algorithms with deep neural networks to diagnostic plant pathology before symptoms devastate your harvest.</p>
+        <div class="cta-group">
+          <a href="#/detect" class="btn btn-primary" id="landing-cta-upload"><i data-lucide="upload-cloud"></i> Upload Leaf Image</a>
+          <a href="#/tech" class="btn btn-secondary" id="landing-cta-learn"><i data-lucide="info"></i> Learn More</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-image-container">
+          <img src="assets/hero_banner.jpg" alt="Agricultural scanning hologram illustration" class="hero-image">
+          <div class="hero-scan-overlay"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Statistics Section -->
+    <div class="stats-grid">
+      <div class="glass-card stat-card">
+        <div class="stat-number glow-text" id="stat-farmers">1,840+</div>
+        <div class="stat-label">Farmers Supported</div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-number glow-text" id="stat-accuracy">97.2%</div>
+        <div class="stat-label">Detection Accuracy</div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-number glow-text" id="stat-diseases">14+</div>
+        <div class="stat-label">Diseases Covered</div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-number glow-text" id="stat-images">48,900+</div>
+        <div class="stat-label">Images Processed</div>
+      </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="section-header">
+      <h2>Advanced System Features</h2>
+      <p>Cutting edge AI engineering meeting next-generation agricultural science to solve global agronomy problems.</p>
+    </div>
+    <div class="features-grid">
+      <div class="glass-card feature-card">
+        <div class="feature-icon"><i data-lucide="brain"></i></div>
+        <h3>AI-Powered Classification</h3>
+        <p>Instantly recognize crop pathogens and disease manifestations using state-of-the-art vision models.</p>
+      </div>
+      <div class="glass-card feature-card">
+        <div class="feature-icon"><i data-lucide="zap"></i></div>
+        <h3>Quantum Feature Optimization</h3>
+        <p>Quantum-inspired algorithms project leaf structures into high-dimensional Hilbert spaces for faster, ultra-precise anomaly extraction.</p>
+      </div>
+      <div class="glass-card feature-card">
+        <div class="feature-icon"><i data-lucide="activity"></i></div>
+        <h3>Real-time Diagnostics</h3>
+        <p>Get results within seconds, including highlighted infected zones, severity rating metrics, and treatment pipelines.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: AUTHENTICATION -->
+  <!-- LOGIN VIEW -->
+  <section class="view-section" id="login-view">
+    <div class="auth-container">
+      <div class="glass-card auth-card">
+        <div class="auth-header">
+          <h2>Welcome Back</h2>
+          <p>Login to your Quantum Vision portal</p>
+        </div>
+        <form class="auth-form" id="login-form">
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <input type="email" id="login-email" class="form-control" placeholder="farmer@quantumvision.com" required>
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" class="form-control" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top: 10px;" id="login-submit-btn">Authorize Access</button>
+          <div class="auth-footer-links">
+            <a href="#/register" id="link-to-register">Create Account</a>
+            <a href="#/forgot" id="link-to-forgot">Forgot Password?</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER VIEW -->
+  <section class="view-section" id="register-view">
+    <div class="auth-container">
+      <div class="glass-card auth-card">
+        <div class="auth-header">
+          <h2>Create Account</h2>
+          <p>Register as Farmer, Researcher, or Admin</p>
+        </div>
+        <form class="auth-form" id="register-form">
+          <div class="form-group">
+            <label for="reg-name">Full Name</label>
+            <input type="text" id="reg-name" class="form-control" placeholder="Dr. V. Selvaraj" required>
+          </div>
+          <div class="form-group">
+            <label for="reg-email">Email Address</label>
+            <input type="email" id="reg-email" class="form-control" placeholder="selvaraj@agric.gov" required>
+          </div>
+          <div class="form-group">
+            <label for="reg-role">Account Type</label>
+            <select id="reg-role" class="form-control" style="background-color: var(--bg-color);" required>
+              <option value="farmer">Farmer</option>
+              <option value="officer">Agricultural Officer</option>
+              <option value="researcher">Researcher</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="reg-password">Password</label>
+            <input type="password" id="reg-password" class="form-control" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top: 10px;" id="register-submit-btn">Initialize Registry</button>
+          <div class="auth-footer-links" style="justify-content: center;">
+            <span style="color: var(--text-secondary); margin-right: 5px;">Already have an account?</span>
+            <a href="#/login">Login</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORGOT PASSWORD VIEW -->
+  <section class="view-section" id="forgot-view">
+    <div class="auth-container">
+      <div class="glass-card auth-card">
+        <div class="auth-header">
+          <h2>Reset Password</h2>
+          <p>Enter email to retrieve security keys</p>
+        </div>
+        <form class="auth-form" id="forgot-form">
+          <div class="form-group">
+            <label for="forgot-email">Registered Email</label>
+            <input type="email" id="forgot-email" class="form-control" placeholder="farmer@quantumvision.com" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top: 10px;" id="forgot-submit-btn">Send Recovery Link</button>
+          <div class="auth-footer-links" style="justify-content: center;">
+            <a href="#/login">Return to Login</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: FARMER DASHBOARD -->
+  <section class="view-section" id="dashboard-view">
+    <div class="dashboard-grid">
+      
+      <!-- WEATHER INFO CARD -->
+      <div class="glass-card span-2">
+        <div class="card-title-row">
+          <h3>Real-time Micro-Climate</h3>
+          <i data-lucide="cloud-sun" style="color: var(--neon-blue);"></i>
+        </div>
+        <div class="weather-widget">
+          <div class="weather-info">
+            <span class="weather-temp" id="weather-temp-val">28°C</span>
+            <span style="font-weight: 500;" id="weather-desc-val">Partly Cloudy</span>
+            <span style="font-size: 0.8rem; color: var(--text-secondary);" id="weather-location-val">Sector C, Farm Block A</span>
+          </div>
+          <div class="weather-stats">
+            <div>Humidity: <strong id="weather-hum-val">72%</strong></div>
+            <div>Wind: <strong id="weather-wind-val">14 km/h SW</strong></div>
+            <div>UV Index: <strong id="weather-uv-val">High (8)</strong></div>
+            <div>Precipitation: <strong id="weather-prec-val">20%</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CROP HEALTH SCORE -->
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Crop Health Index</h3>
+          <i data-lucide="heart" style="color: var(--severity-low);"></i>
+        </div>
+        <div class="crop-score-container">
+          <div class="progress-circle">
+            <svg class="progress-svg">
+              <defs>
+                <linearGradient id="scoreGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="var(--neon-green)" />
+                  <stop offset="100%" stop-color="var(--neon-blue)" />
+                </linearGradient>
+              </defs>
+              <circle class="progress-bg-circle" cx="50" cy="50" r="45" />
+              <circle class="progress-bar-circle" id="dashboard-health-score-circle" cx="50" cy="50" r="45" />
+            </svg>
+            <div class="progress-text" id="dashboard-health-score-txt">84%</div>
+          </div>
+          <div>
+            <div style="font-size: 0.8rem; color: var(--text-secondary);">Current Status:</div>
+            <div style="font-weight: bold; color: var(--neon-green);" id="dashboard-health-status-label">Stable Good</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DETECTION ACCURACY -->
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>System Precision</h3>
+          <i data-lucide="target" style="color: var(--neon-blue);"></i>
+        </div>
+        <div class="card-value glow-text" id="dash-precision-val">96.8%</div>
+        <div class="card-desc">Average model confidence across all crop types</div>
+      </div>
+
+      <!-- SCAN STATS CARDS -->
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Total Scans</h3>
+          <i data-lucide="scan" style="color: var(--neon-blue);"></i>
+        </div>
+        <div class="card-value" id="dash-total-scans">142</div>
+        <div class="card-desc"><span class="trend-up">+12</span> since last week</div>
+      </div>
+
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Healthy Canopy</h3>
+          <i data-lucide="shield-check" style="color: var(--severity-low);"></i>
+        </div>
+        <div class="card-value" id="dash-healthy-scans">98</div>
+        <div class="card-desc">69% of analyzed leaves</div>
+      </div>
+
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Pathogens Detected</h3>
+          <i data-lucide="shield-alert" style="color: var(--severity-medium);"></i>
+        </div>
+        <div class="card-value" id="dash-diseased-scans">44</div>
+        <div class="card-desc">Treatment recommended for all cases</div>
+      </div>
+
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>High Risk Outbreaks</h3>
+          <i data-lucide="flame" style="color: var(--severity-high);"></i>
+        </div>
+        <div class="card-value glow-text" style="color: var(--severity-high);" id="dash-high-risk-alerts">3</div>
+        <div class="card-desc"><span class="trend-down">Critical alert:</span> Late Blight, Mosaic Virus</div>
+      </div>
+
+      <!-- QUICK ACTIONS -->
+      <div class="glass-card span-4" style="margin-top: 12px;">
+        <div class="card-title-row" style="margin-bottom: 20px;">
+          <h3>Quick Diagnostic Actions</h3>
+        </div>
+        <div class="quick-actions">
+          <div class="action-card" id="qa-upload">
+            <i data-lucide="upload-cloud" class="action-icon" style="width: 28px; height: 28px;"></i>
+            <span style="font-family: 'Orbitron', sans-serif; font-size: 0.8rem; font-weight: 600;">Upload Leaf Image</span>
+          </div>
+          <div class="action-card" id="qa-camera">
+            <i data-lucide="camera" class="action-icon" style="width: 28px; height: 28px;"></i>
+            <span style="font-family: 'Orbitron', sans-serif; font-size: 0.8rem; font-weight: 600;">Open Scanner Camera</span>
+          </div>
+          <div class="action-card" id="qa-reports">
+            <i data-lucide="file-text" class="action-icon" style="width: 28px; height: 28px;"></i>
+            <span style="font-family: 'Orbitron', sans-serif; font-size: 0.8rem; font-weight: 600;">Browse Scan History</span>
+          </div>
+          <div class="action-card" id="qa-treatments">
+            <i data-lucide="activity" class="action-icon" style="width: 28px; height: 28px;"></i>
+            <span style="font-family: 'Orbitron', sans-serif; font-size: 0.8rem; font-weight: 600;">Review Treatment Protocols</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHARTS SECTION -->
+      <div class="glass-card span-2" style="margin-top: 12px;">
+        <div class="card-title-row">
+          <h3>Disease Incidence Breakdown</h3>
+          <i data-lucide="pie-chart"></i>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chart-disease-dist"></canvas>
+        </div>
+      </div>
+
+      <div class="glass-card span-2" style="margin-top: 12px;">
+        <div class="card-title-row">
+          <h3>Crop Health Trend (Weekly)</h3>
+          <i data-lucide="trending-up"></i>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chart-health-trend"></canvas>
+        </div>
+      </div>
+
+      <!-- RECENT REPORTS -->
+      <div class="glass-card span-4" style="margin-top: 12px;">
+        <div class="card-title-row">
+          <h3>Recent Scan Diagnostic Reports</h3>
+          <a href="#/history" style="font-size: 0.8rem; color: var(--neon-blue); text-decoration: none;">View All History</a>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Scan ID</th>
+                <th>Crop Type</th>
+                <th>Diagnostic Label</th>
+                <th>Date / Time</th>
+                <th>Severity</th>
+                <th>Confidence</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="dashboard-recent-table-body">
+              <!-- Inserted dynamically via app.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VIEW 4: DISEASE DETECTION MODULE -->
+  <section class="view-section" id="detect-view">
+    <div class="section-header">
+      <h2>Interactive Diagnostic Portal</h2>
+      <p>Initiate plant pathology scanning by uploading a high-resolution leaf photo or deploying the live web camera module.</p>
+    </div>
+    
+    <div class="detection-container">
+      
+      <!-- LEFT MODULE: IMAGE UPLOADER -->
+      <div class="glass-card">
+        <div class="card-title-row" style="margin-bottom: 24px;">
+          <h3>Leaf Image Ingestion</h3>
+          <div style="display: flex; gap: 8px;">
+            <button class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.75rem;" id="btn-toggle-camera"><i data-lucide="camera"></i> Switch to Camera</button>
+            <button class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.75rem; display: none;" id="btn-toggle-upload"><i data-lucide="upload-cloud"></i> Switch to Upload</button>
+          </div>
+        </div>
+
+        <!-- Uploader Zone -->
+        <div class="upload-zone" id="leaf-upload-dropzone">
+          <input type="file" id="leaf-file-input" accept="image/*" style="display: none;">
+          <div class="upload-icon"><i data-lucide="arrow-up-to-line" style="width: 48px; height: 48px;"></i></div>
+          <div>
+            <h4 style="margin-bottom: 6px;">Drag & Drop Leaf Image</h4>
+            <p style="color: var(--text-secondary); font-size: 0.85rem;">or click to browse filesystem</p>
+          </div>
+          <button class="btn btn-primary" id="btn-browse-file" style="padding: 8px 16px; font-size: 0.8rem;">Browse Files</button>
+        </div>
+
+        <!-- Camera Zone -->
+        <div class="camera-container" id="leaf-camera-container">
+          <div class="camera-preview" id="simulated-camera-preview">
+            <i data-lucide="camera-off" style="color: var(--text-muted); width: 48px; height: 48px;"></i>
+            <span style="color: var(--text-secondary); margin-left: 12px; font-size: 0.90rem;">Initializing simulated optics...</span>
+          </div>
+          <button class="camera-shutter" id="btn-shutter-snap" title="Capture Image"></button>
+        </div>
+
+        <!-- Image Preview Frame -->
+        <div class="preview-container" id="leaf-preview-container">
+          <img src="" alt="Selected leaf specimen" class="preview-image" id="leaf-preview-img">
+          <div class="scanning-laser-line" id="scanning-laser-line-element"></div>
+          <button class="btn btn-secondary" id="btn-clear-preview" style="position: absolute; top: 10px; right: 10px; padding: 4px 8px; font-size: 0.7rem;"><i data-lucide="trash"></i> Clear</button>
+        </div>
+
+        <!-- Preloaded Mock Images (Quick Demo Mode) -->
+        <div style="margin-top: 20px; border-top: 1px solid var(--glass-border); padding-top: 16px;">
+          <h4 style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 12px; font-family: 'Orbitron', sans-serif;">PROTOTYPE QUICK RUN: SELECT PRELOADED IMAGE</h4>
+          <div style="display: flex; gap: 12px;">
+            <button class="btn btn-secondary" id="demo-load-healthy" style="padding: 6px 12px; font-size: 0.75rem;"><i data-lucide="leaf"></i> Healthy Leaf Demo</button>
+            <button class="btn btn-secondary" id="demo-load-diseased" style="padding: 6px 12px; font-size: 0.75rem;"><i data-lucide="flame"></i> Diseased Leaf Demo</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT MODULE: CROP SELECTOR & ANALYZE BUTTON -->
+      <div class="glass-card">
+        <div class="card-title-row" style="margin-bottom: 20px;">
+          <h3>Specimen Metadata</h3>
+          <i data-lucide="info" style="color: var(--neon-blue);"></i>
+        </div>
+        
+        <div class="crop-selector-container">
+          <label style="font-family: 'Orbitron', sans-serif; font-size: 0.8rem; color: var(--text-secondary);">Select Target Crop Type</label>
+          <div class="crop-select-grid" id="crop-selector-grid">
+            <!-- Rendered dynamically from data.js -->
+          </div>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <button class="btn btn-primary" id="btn-trigger-analysis" style="width: 100%; padding: 16px;" disabled>
+            <i data-lucide="aperture"></i> Run Quantum Vision Scan
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- WORKFLOW PIPELINE ANIMATION SECTION -->
+    <div class="workflow-section" id="detection-workflow-wrapper">
+      <div class="glass-card" style="position: relative;">
+        <div class="card-title-row" style="margin-bottom: 12px;">
+          <h3>Active Quantum AI Pipeline Operations</h3>
+          <span style="font-family: 'Orbitron', sans-serif; font-size: 0.75rem; color: var(--neon-blue);" id="pipeline-status-indicator">STANDBY</span>
+        </div>
+        
+        <div class="processing-spinner" id="pipeline-general-spinner" style="display: none;"></div>
+
+        <!-- Animated cards -->
+        <div class="workflow-grid" id="pipeline-grid-nodes">
+          <div class="workflow-node" id="node-img">
+            <div class="node-icon"><i data-lucide="image"></i></div>
+            <div class="node-title">Leaf Specimen Ingestion</div>
+          </div>
+          
+          <div class="workflow-arrow"><i data-lucide="chevron-right"></i></div>
+          
+          <div class="workflow-node" id="node-preprocess">
+            <div class="node-icon"><i data-lucide="sliders"></i></div>
+            <div class="node-title">Image Preprocessing</div>
+          </div>
+          
+          <div class="workflow-arrow"><i data-lucide="chevron-right"></i></div>
+          
+          <div class="workflow-node" id="node-quantum">
+            <div class="node-icon"><i data-lucide="atom"></i></div>
+            <div class="node-title">Quantum Feature Mapping</div>
+          </div>
+          
+          <div class="workflow-arrow"><i data-lucide="chevron-right"></i></div>
+          
+          <div class="workflow-node" id="node-ai">
+            <div class="node-icon"><i data-lucide="cpu"></i></div>
+            <div class="node-title">AI Disease Detection</div>
+          </div>
+          
+          <div class="workflow-arrow"><i data-lucide="chevron-right"></i></div>
+          
+          <div class="workflow-node" id="node-predict">
+            <div class="node-icon"><i data-lucide="file-question"></i></div>
+            <div class="node-title">Disease Prediction</div>
+          </div>
+          
+          <div class="workflow-arrow"><i data-lucide="chevron-right"></i></div>
+          
+          <div class="workflow-node" id="node-severity">
+            <div class="node-icon"><i data-lucide="activity"></i></div>
+            <div class="node-title">Severity Analysis</div>
+          </div>
+          
+          <div class="workflow-arrow"><i data-lucide="chevron-right"></i></div>
+          
+          <div class="workflow-node" id="node-treatment">
+            <div class="node-icon"><i data-lucide="pill"></i></div>
+            <div class="node-title">Treatment Formulation</div>
+          </div>
+          
+          <div class="workflow-arrow"><i data-lucide="chevron-right"></i></div>
+          
+          <div class="workflow-node" id="node-sync">
+            <div class="node-icon"><i data-lucide="refresh-cw"></i></div>
+            <div class="node-title">Dashboard Sync</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 5 & 6: DETECTION RESULT & TREATMENT RECOMMENDATION PAGE -->
+  <section class="view-section" id="result-view">
+    <div class="section-header">
+      <h2>Pathology Diagnostic Report</h2>
+      <p id="result-specimen-id">Report ID: QV-2026-9041</p>
+    </div>
+
+    <div class="results-container">
+      
+      <!-- LEFT BLOCK: ANNOTATED SPECIMEN IMAGE -->
+      <div class="glass-card" style="display: flex; flex-direction: column; gap: 20px;">
+        <div class="card-title-row">
+          <h3>Specimen Visualization</h3>
+          <span style="font-family: 'Orbitron', sans-serif; font-size: 0.8rem; color: var(--text-secondary);" id="result-specimen-crop">Crop: Tomato</span>
+        </div>
+        
+        <div class="annotated-image-wrapper">
+          <img src="assets/diseased_leaf.jpg" alt="Infected leaf visual overlay" class="annotated-image" id="result-specimen-img-view">
+          <div class="infected-bounding-box" id="result-bounding-box"></div>
+        </div>
+        
+        <div style="background: rgba(4, 13, 18, 0.4); padding: 16px; border-radius: 12px; border: 1px solid var(--glass-border);">
+          <h4 style="font-size: 0.85rem; color: var(--neon-blue); margin-bottom: 8px; font-family: 'Orbitron', sans-serif;">QUANTUM PIPELINE METADATA</h4>
+          <ul style="font-size: 0.8rem; color: var(--text-secondary); list-style: none; display: flex; flex-direction: column; gap: 6px;">
+            <li>Quantum Optimization State: <strong style="color: var(--neon-green);" id="result-quantum-opt-state">OPTIMIZED (94.6%)</strong></li>
+            <li>Estimated Processing Time: <strong id="result-process-time">140 ms</strong></li>
+            <li>Quantum Qubit State Vectors: <code style="color: var(--neon-blue);" id="result-quantum-vector">|ψ⟩ = 0.94|0⟩ + 0.34|1⟩</code></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGHT BLOCK: DIAGNOSTIC LOG & STATS -->
+      <div class="glass-card" style="display: flex; flex-direction: column; gap: 20px;">
+        <div class="result-header-block">
+          <div>
+            <h3 id="result-disease-name" style="font-size: 1.5rem; color: var(--text-primary);">Early Blight</h3>
+            <em id="result-scientific-name" style="font-size: 0.85rem; color: var(--text-secondary);">Alternaria solani</em>
+          </div>
+          <span class="result-status status-diseased" id="result-status-badge">DISEASE DETECTED</span>
+        </div>
+
+        <div class="detail-metrics-grid">
+          <div class="metric-box">
+            <div class="metric-label">Model Confidence</div>
+            <div class="metric-value" style="color: var(--neon-blue);" id="result-confidence-val">94.2%</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">Infection Severity</div>
+            <div class="metric-value">
+              <span class="severity-pill sev-medium" id="result-severity-badge">MEDIUM</span>
+            </div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">Affected Surface Area</div>
+            <div class="metric-value" id="result-affected-area">18.5%</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-label">Quantum Feature Score</div>
+            <div class="metric-value" style="color: var(--neon-green);" id="result-quantum-score">0.892 QFS</div>
+          </div>
+        </div>
+
+        <div>
+          <h4 style="font-size: 0.85rem; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 8px; font-family: 'Orbitron', sans-serif;">AI Pathology Explanation</h4>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5;" id="result-ai-explanation">
+            Concentric brown lesion circles resembling bullseyes detected on leaf tissue. The signature pattern indicates high probability of early stage Early Blight, caused by Alternaria solani. Prompt fungicide treatment recommended.
+          </p>
+        </div>
+
+        <!-- Action row -->
+        <div style="display: flex; gap: 12px; margin-top: 10px;">
+          <a href="#/detect" class="btn btn-secondary"><i data-lucide="scan"></i> Scan New Leaf</a>
+          <button class="btn btn-primary" id="btn-jump-treatments"><i data-lucide="shield-check"></i> View Treatment Guide</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- TREATMENT PROTOCOLS (SECTION 6) -->
+    <div class="glass-card" style="margin-top: 40px;" id="treatment-details-card">
+      <div class="card-title-row" style="border-bottom: 1px solid var(--glass-border); padding-bottom: 16px; margin-bottom: 24px;">
+        <h3>AI-Recommended Treatment Protocols</h3>
+        <span style="font-size: 0.8rem; font-family: 'Orbitron', sans-serif; color: var(--neon-green);" id="treatment-recovery-eta">Estimated Recovery: 10 - 14 Days</span>
+      </div>
+
+      <div class="treatment-grid">
+        <div class="treatment-card">
+          <div class="treatment-icon-wrapper"><i data-lucide="sprout"></i></div>
+          <div class="treatment-details">
+            <h4>Organic Treatment Path</h4>
+            <p id="treat-organic">Apply organic copper fungicides, copper octanoate, or serenade garden disease control. Remove lower leaves to reduce soil splash.</p>
+          </div>
+        </div>
+
+        <div class="treatment-card">
+          <div class="treatment-icon-wrapper"><i data-lucide="flask"></i></div>
+          <div class="treatment-details">
+            <h4>Chemical Remediation</h4>
+            <p id="treat-chemical">Apply chlorothalonil, mancozeb, or difenoconazole spray at the first sign of disease.</p>
+          </div>
+        </div>
+
+        <div class="treatment-card">
+          <div class="treatment-icon-wrapper"><i data-lucide="shield"></i></div>
+          <div class="treatment-details">
+            <h4>Preventive Safeguards</h4>
+            <p id="treat-preventive">Rotate crops, avoid overhead watering, ensure proper plant spacing, and destroy crop residues post-harvest.</p>
+          </div>
+        </div>
+
+        <div class="treatment-card">
+          <div class="treatment-icon-wrapper"><i data-lucide="droplet"></i></div>
+          <div class="treatment-details">
+            <h4>Watering & Moisture Strategy</h4>
+            <p id="treat-watering">Water early morning at the base only. Maintain moderate soil moisture.</p>
+          </div>
+        </div>
+
+        <div class="treatment-card">
+          <div class="treatment-icon-wrapper"><i data-lucide="leaf"></i></div>
+          <div class="treatment-details">
+            <h4>Recommended Fertilizer</h4>
+            <p id="treat-fertilizer">High-potassium organic fertilizer to boost immunity. Avoid excess nitrogen.</p>
+          </div>
+        </div>
+
+        <div class="treatment-card">
+          <div class="treatment-icon-wrapper"><i data-lucide="activity"></i></div>
+          <div class="treatment-details">
+            <h4>Targeted Pesticides / Fungicides</h4>
+            <p id="treat-pesticide">Fungicides containing Chlorothalonil or Mancozeb.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expert advice box -->
+      <div style="margin-top: 30px; padding: 16px; border-radius: 12px; background: rgba(52, 211, 153, 0.05); border: 1px solid rgba(52, 211, 153, 0.2); display: flex; gap: 16px; align-items: flex-start;">
+        <i data-lucide="users" style="color: var(--neon-green); flex-shrink: 0; margin-top: 2px;"></i>
+        <div>
+          <h4 style="font-size: 0.9rem; color: var(--neon-green); margin-bottom: 4px; font-family: 'Orbitron', sans-serif;">Agronomist Expert Suggestion</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary);" id="treat-expert">Prune infected lower branches immediately. Maintain a 3-year crop rotation cycle avoiding solanaceous crops.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 7: DISEASE HISTORY -->
+  <section class="view-section" id="history-view">
+    <div class="section-header">
+      <h2>Diagnostic Scanning History</h2>
+      <p>Consult historical diagnostic scans, review severity logs, and track treatment status.</p>
+    </div>
+
+    <div class="glass-card">
+      
+      <!-- Filters and Search -->
+      <div class="history-controls">
+        <div class="search-wrapper">
+          <i data-lucide="search" class="search-icon-inside" style="width: 18px; height: 18px;"></i>
+          <input type="text" id="history-search" class="form-control search-input" placeholder="Search by Crop, Disease, or Scan ID...">
+        </div>
+        
+        <div class="filter-wrapper">
+          <select id="filter-crop" class="form-control" style="background-color: var(--bg-color);">
+            <option value="all">All Crops</option>
+            <option value="tomato">Tomato</option>
+            <option value="potato">Potato</option>
+            <option value="rice">Rice</option>
+            <option value="corn">Corn</option>
+            <option value="cotton">Cotton</option>
+            <option value="wheat">Wheat</option>
+            <option value="chili">Chili</option>
+            <option value="banana">Banana</option>
+            <option value="mango">Mango</option>
+          </select>
+
+          <select id="filter-severity" class="form-control" style="background-color: var(--bg-color);">
+            <option value="all">All Severities</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+          </select>
+
+          <select id="filter-status" class="form-control" style="background-color: var(--bg-color);">
+            <option value="all">All Statuses</option>
+            <option value="Healthy">Healthy</option>
+            <option value="Diagnosed">Diagnosed</option>
+            <option value="Under Treatment">Under Treatment</option>
+            <option value="Resolved">Resolved</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- History Data Table -->
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Specimen</th>
+              <th>Scan ID</th>
+              <th>Crop Name</th>
+              <th>Diagnosis</th>
+              <th>Date Scanned</th>
+              <th>Severity</th>
+              <th>Confidence</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="history-table-body">
+            <!-- Injected dynamically via app.js -->
+          </tbody>
+        </table>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+        <span style="font-size: 0.85rem; color: var(--text-secondary);" id="history-row-count">Showing 12 of 12 scans</span>
+        <div style="display: flex; gap: 8px;">
+          <button class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.75rem;" disabled>Previous</button>
+          <button class="btn btn-secondary" style="padding: 6px 12px; font-size: 0.75rem;" disabled>Next</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VIEW 8: ANALYTICS PAGE -->
+  <section class="view-section" id="analytics-view">
+    <div class="section-header">
+      <h2>Advanced Pathology Analytics</h2>
+      <p>Epidemic tracking, crop vulnerability metrics, and system performance diagnostics.</p>
+    </div>
+
+    <div class="dashboard-grid">
+      
+      <!-- DISEASE SPREAD HEATMAP -->
+      <div class="glass-card span-2">
+        <div class="card-title-row">
+          <h3>Outbreak Spread Heatmap</h3>
+          <i data-lucide="map-pin" style="color: var(--severity-high);"></i>
+        </div>
+        <div class="heatmap-container" id="geo-heatmap-simulator">
+          <!-- Markers -->
+          <div class="heatmap-marker" style="top: 20%; left: 30%; width: 25px; height: 25px; opacity: 0.7;" title="High concentration: Early Blight"></div>
+          <div class="heatmap-marker" style="top: 60%; left: 45%; width: 40px; height: 40px; opacity: 0.8;" title="Critical outbreak: Late Blight"></div>
+          <div class="heatmap-marker" style="top: 40%; left: 70%; width: 18px; height: 18px; opacity: 0.6;" title="Mosaic Virus Alert"></div>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-secondary); margin-top: 12px;">
+          <span>Block A (North Sector)</span>
+          <span>Block B (Central Station)</span>
+          <span>Block C (East Nursery)</span>
+        </div>
+      </div>
+
+      <!-- RISK LEVEL LEVEL MATRIX -->
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Risk Level Allocation</h3>
+          <i data-lucide="alert-triangle" style="color: var(--severity-medium);"></i>
+        </div>
+        <div class="chart-wrapper" style="height: 180px;">
+          <canvas id="chart-risk-allocation"></canvas>
+        </div>
+        <div style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 8px;">
+          High risk cases require immediate quarantine protocols.
+        </div>
+      </div>
+
+      <!-- PERFORMANCE METRICS -->
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Model Latency & Performance</h3>
+          <i data-lucide="cpu" style="color: var(--neon-blue);"></i>
+        </div>
+        <ul style="font-size: 0.85rem; color: var(--text-secondary); list-style: none; display: flex; flex-direction: column; gap: 10px;">
+          <li style="display: flex; justify-content: space-between;"><span>Mean AI Inference Time:</span> <strong>112 ms</strong></li>
+          <li style="display: flex; justify-content: space-between;"><span>Quantum Feature Processing:</span> <strong>28 ms</strong></li>
+          <li style="display: flex; justify-content: space-between;"><span>F1 Score (Validation):</span> <strong style="color: var(--neon-green);">0.974</strong></li>
+          <li style="display: flex; justify-content: space-between;"><span>False Positive Rate:</span> <strong>0.84%</strong></li>
+        </ul>
+      </div>
+
+      <!-- MONTHLY REPORT SCAN TRENDS -->
+      <div class="glass-card span-4" style="margin-top: 12px;">
+        <div class="card-title-row">
+          <h3>Monthly Analytical Reports & Scan Trends</h3>
+          <i data-lucide="bar-chart-3"></i>
+        </div>
+        <div class="chart-wrapper" style="height: 300px;">
+          <canvas id="chart-monthly-trends"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VIEW 9: ADMIN DASHBOARD -->
+  <section class="view-section" id="admin-view">
+    <div class="section-header">
+      <h2>Administrative Console</h2>
+      <p>Registry monitoring, global statistics, and training dataset parameters.</p>
+    </div>
+
+    <div class="dashboard-grid">
+      
+      <!-- STATS -->
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Total Registered Farmers</h3>
+          <i data-lucide="users" style="color: var(--neon-blue);"></i>
+        </div>
+        <div class="card-value" id="admin-total-farmers">1,842</div>
+        <div class="card-desc">Active in 12 regional clusters</div>
+      </div>
+
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Total Users Online</h3>
+          <i data-lucide="activity" style="color: var(--neon-green);"></i>
+        </div>
+        <div class="card-value" id="admin-users-online">241</div>
+        <div class="card-desc">Farmers + Agricultural Officers</div>
+      </div>
+
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Aggregated Scans</h3>
+          <i data-lucide="database" style="color: var(--neon-blue);"></i>
+        </div>
+        <div class="card-value" id="admin-total-scans-global">48,920</div>
+        <div class="card-desc">Uploaded leaf diagnostics</div>
+      </div>
+
+      <div class="glass-card">
+        <div class="card-title-row">
+          <h3>Primary Epidemic</h3>
+          <i data-lucide="flame" style="color: var(--severity-high);"></i>
+        </div>
+        <div class="card-value" style="font-size: 1.4rem; color: var(--severity-high); padding: 5px 0;" id="admin-common-disease">Late Blight</div>
+        <div class="card-desc">Highly active on Potato crops</div>
+      </div>
+
+      <!-- DATASET DISTRIBUTIONS -->
+      <div class="glass-card span-2" style="margin-top: 12px;">
+        <div class="card-title-row">
+          <h3>Class Distribution of AI Datasets</h3>
+          <i data-lucide="bar-chart-horizontal"></i>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="chart-admin-dataset"></canvas>
+        </div>
+      </div>
+
+      <!-- USER REGISTRY MANAGEMENT -->
+      <div class="glass-card span-2" style="margin-top: 12px;">
+        <div class="card-title-row">
+          <h3>Recent Administrative Activities</h3>
+          <i data-lucide="shield-alert"></i>
+        </div>
+        <div class="user-list" id="admin-activities-list">
+          <div class="user-item">
+            <div class="user-meta">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=100" alt="User avatar" class="user-avatar-sm">
+              <div>
+                <strong style="font-size: 0.85rem;">Dr. Ananya Roy</strong>
+                <div style="font-size: 0.75rem; color: var(--text-secondary);">Added new dataset labels for chilis.</div>
+              </div>
+            </div>
+            <div class="user-role-badge">Researcher</div>
+          </div>
+          
+          <div class="user-item">
+            <div class="user-meta">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=100" alt="User avatar" class="user-avatar-sm">
+              <div>
+                <strong style="font-size: 0.85rem;">Rajesh Kumar</strong>
+                <div style="font-size: 0.75rem; color: var(--text-secondary);">Uploaded 45 potato scans from Sector G.</div>
+              </div>
+            </div>
+            <div class="user-role-badge">Farmer</div>
+          </div>
+
+          <div class="user-item">
+            <div class="user-meta">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=100" alt="User avatar" class="user-avatar-sm">
+              <div>
+                <strong style="font-size: 0.85rem;">Sarah Jenkins</strong>
+                <div style="font-size: 0.75rem; color: var(--text-secondary);">Resolved Blight outbreak in North Farm.</div>
+              </div>
+            </div>
+            <div class="user-role-badge">Agri Officer</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VIEW 10: ABOUT TECHNOLOGY -->
+  <section class="view-section" id="tech-view">
+    <div class="section-header">
+      <h2>Quantum Vision Core Architecture</h2>
+      <p>Understand the hybrid classical-quantum technology stack behind the diagnostic engine.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;">
+      <div>
+        <h3 style="color: var(--neon-green); margin-bottom: 16px;">Hybrid Quantum-Classical Architecture</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 20px;">
+          Standard machine learning models struggle to detect early-stage cellular crop diseases because the initial visual markers are highly subtle, low-contrast, and hidden within the leaf texture.
+        </p>
+        <p style="color: var(--text-secondary); margin-bottom: 20px;">
+          Our system addresses this limitation using **Quantum Feature Optimization (QFO)**. By mapping classical leaf pixels into higher-dimensional quantum state representations (Hilbert spaces), we can find correlations and features that are mathematically impossible to distinguish with classical neural networks alone.
+        </p>
+        <p style="color: var(--text-secondary); border-left: 3px solid var(--neon-blue); padding-left: 16px; margin-bottom: 20px; font-style: italic;">
+          Prototype Note: The Quantum Feature Optimization is currently represented as a high-fidelity visual and computational prototype. This mathematical feature pipeline is designed to be fully implemented using quantum hardware frameworks such as IBM's <strong>Qiskit</strong> or Xanadu's <strong>PennyLane</strong>.
+        </p>
+      </div>
+
+      <div class="glass-card text-center" style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
+        <div class="quantum-bloch-sphere">
+          <div class="quantum-state-vector"></div>
+        </div>
+        <h4 style="margin-bottom: 8px;">Hilbert Space Projection Vector</h4>
+        <p style="font-size: 0.8rem; color: var(--text-secondary); max-width: 300px; margin: 0 auto;">
+          Simulating 8 qubits mapping optimized crop textures to classify pathogen variants.
+        </p>
+      </div>
+    </div>
+
+    <!-- Architectural Pipeline Cards -->
+    <div class="tech-diagram-container">
+      <h3 style="text-align: center; margin-bottom: 30px; font-family: 'Orbitron', sans-serif;">Complete Diagnostic Stack</h3>
+      
+      <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px;">
+        <div class="glass-card" style="padding: 16px; text-align: center;">
+          <div class="feature-icon" style="margin: 0 auto 12px;"><i data-lucide="sliders"></i></div>
+          <h4 style="font-size: 0.85rem; margin-bottom: 8px;">1. Image Preprocessing</h4>
+          <p style="font-size: 0.75rem; color: var(--text-secondary);">Image resize, contrast normalization (CLAHE), and noise reduction filters.</p>
+        </div>
+
+        <div class="glass-card" style="padding: 16px; text-align: center;">
+          <div class="feature-icon" style="margin: 0 auto 12px;"><i data-lucide="atom"></i></div>
+          <h4 style="font-size: 0.85rem; margin-bottom: 8px;">2. Quantum Feature Mapping</h4>
+          <p style="font-size: 0.75rem; color: var(--text-secondary);">Projecting classical arrays to quantum amplitudes, optimizing feature boundary separation.</p>
+        </div>
+
+        <div class="glass-card" style="padding: 16px; text-align: center;">
+          <div class="feature-icon" style="margin: 0 auto 12px;"><i data-lucide="cpu"></i></div>
+          <h4 style="font-size: 0.85rem; margin-bottom: 8px;">3. AI Classification</h4>
+          <p style="font-size: 0.75rem; color: var(--text-secondary);">Deep convolutional models categorize the optimized states into precise diseases.</p>
+        </div>
+
+        <div class="glass-card" style="padding: 16px; text-align: center;">
+          <div class="feature-icon" style="margin: 0 auto 12px;"><i data-lucide="activity"></i></div>
+          <h4 style="font-size: 0.85rem; margin-bottom: 8px;">4. Severity Analysis</h4>
+          <p style="font-size: 0.75rem; color: var(--text-secondary);">Pixel-level segmented masks evaluate surface infection percentage and decay index.</p>
+        </div>
+
+        <div class="glass-card" style="padding: 16px; text-align: center;">
+          <div class="feature-icon" style="margin: 0 auto 12px;"><i data-lucide="pill"></i></div>
+          <h4 style="font-size: 0.85rem; margin-bottom: 8px;">5. Recommendation Engine</h4>
+          <p style="font-size: 0.75rem; color: var(--text-secondary);">Expert rules formulate precise organic, chemical, and watering schedules.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo-desc">
+        <a href="#/landing" class="logo">
+          <div class="logo-icon">
+            <i data-lucide="eye" style="stroke: #040d12; width: 22px; height: 22px;"></i>
+          </div>
+          <div class="logo-text">QUANTUM VISION</div>
+        </a>
+        <p style="font-size: 0.85rem; color: var(--text-secondary);">
+          Next-generation agriculture technology systems for sustainable crop disease management. Empowering global agronomists.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Navigation</h4>
+        <a href="#/landing">Landing Home</a>
+        <a href="#/dashboard">Dashboard</a>
+        <a href="#/detect">Scan Specimen</a>
+        <a href="#/history">Scanning Logs</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Contact & Support</h4>
+        <p style="font-size: 0.85rem; color: var(--text-secondary);"><i data-lucide="mail" style="display: inline; width: 12px; height: 12px; margin-right: 6px;"></i> support@quantumvision.agri</p>
+        <p style="font-size: 0.85rem; color: var(--text-secondary);"><i data-lucide="map-pin" style="display: inline; width: 12px; height: 12px; margin-right: 6px;"></i> Agricultural Tech Hub, Block D, Bangalore, India</p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <span>&copy; 2026 Quantum Vision Inc. All rights reserved.</span>
+      <span>National Hackathon Prototype v1.2</span>
+    </div>
+  </footer>
+
+  <!-- Include Application Code -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

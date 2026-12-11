@@ -1,0 +1,68 @@
+==================================================
+TEST DATASET EVALUATION REPORT
+==================================================
+Test Loss     : 3.0603
+Test Accuracy : 23.19%
+Precision     : 0.2145
+Recall        : 0.2319
+F1 Score      : 0.1944
+
+Confusion Matrix:
+[[0 0 0 ... 0 0 0]
+ [0 0 0 ... 0 0 0]
+ [0 0 0 ... 0 0 0]
+ ...
+ [0 0 0 ... 2 0 1]
+ [0 0 0 ... 0 3 0]
+ [0 0 0 ... 0 0 2]]
+
+Classification Report:
+                                               precision    recall  f1-score   support
+
+                           Apple___Apple_scab       0.00      0.00      0.00         3
+                            Apple___Black_rot       0.00      0.00      0.00         2
+                     Apple___Cedar_apple_rust       0.00      0.00      0.00         1
+                              Apple___healthy       0.33      0.25      0.29         4
+                          Blueberry___healthy       0.20      0.50      0.29         2
+            Cherry_(including_sour)___healthy       0.00      0.00      0.00         3
+                   Corn_(maize)___Common_rust       0.18      0.40      0.25         5
+          Corn_(maize)___Northern_Leaf_Blight       0.00      0.00      0.00         3
+                       Corn_(maize)___healthy       1.00      0.50      0.67         4
+                            Grape___Black_rot       0.00      0.00      0.00         4
+                 Grape___Esca_(Black_Measles)       1.00      0.67      0.80         3
+                              Grape___healthy       0.17      0.67      0.27         3
+                                      Healthy       0.20      0.33      0.25         3
+                                       Mosaic       0.00      0.00      0.00         5
+                       Peach___Bacterial_spot       0.29      1.00      0.44         2
+                              Peach___healthy       0.00      0.00      0.00         7
+                 Pepper_bell___Bacterial_spot       0.00      0.00      0.00         4
+                        Pepper_bell___healthy       0.00      0.00      0.00         1
+                        Potato___Early_blight       1.00      0.25      0.40         4
+                         Potato___Late_blight       0.00      0.00      0.00         2
+                             Potato___healthy       0.00      0.00      0.00         2
+                          Raspberry___healthy       0.00      0.00      0.00         4
+                                       RedRot       0.00      0.00      0.00         2
+                                         Rust       0.43      0.50      0.46         6
+                            Soybean___healthy       0.00      0.00      0.00         1
+                      Squash___Powdery_mildew       0.00      0.00      0.00         6
+                     Strawberry___Leaf_scorch       0.00      0.00      0.00         3
+                         Strawberry___healthy       0.08      0.25      0.12         4
+                      Tomato___Bacterial_spot       0.00      0.00      0.00         4
+                        Tomato___Early_blight       0.00      0.00      0.00         3
+                         Tomato___Late_blight       0.00      0.00      0.00         0
+                           Tomato___Leaf_Mold       0.25      1.00      0.40         1
+                  Tomato___Septoria_leaf_spot       0.00      0.00      0.00         2
+Tomato___Spider_mites_Two_spotted_spider_mite       0.00      0.00      0.00         3
+                         Tomato___Target_Spot       0.00      0.00      0.00         6
+       Tomato___Tomato_Yellow_Leaf_Curl_Virus       0.20      0.50      0.29         4
+                 Tomato___Tomato_mosaic_virus       0.00      0.00      0.00         3
+                             Tomato___healthy       0.00      0.00      0.00         4
+                                       Yellow       0.00      0.00      0.00         2
+                     watermelon___anthracnose       1.00      0.80      0.89         5
+                    watermelon___downy_mildew       1.00      0.67      0.80         3
+                         watermelon___healthy       0.33      1.00      0.50         3
+                    watermelon___mosaic_virus       0.67      1.00      0.80         2
+
+                                     accuracy                           0.23       138
+                                    macro avg       0.19      0.24      0.18       138
+                                 weighted avg       0.21      0.23      0.19       138

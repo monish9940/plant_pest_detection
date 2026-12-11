@@ -1,0 +1,879 @@
+{
+  "users": [
+    {
+      "name": "Dr. V. Selvaraj",
+      "email": "admin@leaflens.ai",
+      "password": "$2a$10$Daz0jlyy5Sv2sKv.gZCl3OKi86mK5PLxqwv3O.iYJ.nwkp815PHAy",
+      "role": "admin",
+      "_id": "6a50c1574ab5c58fc29d33bb",
+      "createdAt": "2026-07-10T09:54:31.984Z"
+    },
+    {
+      "name": "Ramanujam Farmer",
+      "email": "farmer@leaflens.ai",
+      "password": "$2a$10$GH4SVeVS0OyNcfqmjEzxcuKSga4bbnx6mHG3IO..ocEIfh3hOtrVK",
+      "role": "user",
+      "_id": "6a50c1584ab5c58fc29d33bc",
+      "createdAt": "2026-07-10T09:54:32.132Z"
+    },
+    {
+      "name": "PRABU",
+      "email": "prabusaravana20@gmail.com",
+      "password": "$2a$10$06W7li.NHQyv2lCLKquiOO4XbCxLO28mhQly19nT.5XWnVs4FJ6rK",
+      "role": "user",
+      "_id": "6a50c19e4ab5c58fc29d33c7",
+      "createdAt": "2026-07-10T09:55:42.152Z"
+    }
+  ],
+  "scanhistories": [
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "imageUrl": "/uploads/image-1783699786909-909657750.jpg",
+      "crop": "Pepper Bell Leaf",
+      "disease": "Bacterial Spot",
+      "confidence": 15.7,
+      "severity": "High",
+      "affectedArea": "29.7%",
+      "detectionTimeMs": 104,
+      "quantumMetrics": {
+        "qubitFidelity": 95.27,
+        "entanglementEntropy": 0.82,
+        "stateCoherence": 92.15,
+        "optimizationGain": "+18.8%"
+      },
+      "treatmentDetails": {
+        "chemical": "Apply protectant chemical fungicides containing Chlorothalonil or Azoxystrobin.",
+        "organic": "Apply Neem oil spray, baking soda solution (3 tbsp per gallon of water), or copper octanoate spray.",
+        "fertilizer": "Phosphorus-rich fertilizer to support root vigor and quick leaf regrowth.",
+        "recoveryTime": "7 - 10 Days",
+        "prevention": "Prune and destroy infected leaves, avoid touching dry foliage, and apply thick mulch to block soil-borne spores."
+      },
+      "spots": [
+        {
+          "h": 38.84,
+          "w": 31.25,
+          "x": 25,
+          "y": 50.45
+        },
+        {
+          "h": 39.29,
+          "w": 44.2,
+          "x": 4.46,
+          "y": 0.45
+        },
+        {
+          "h": 21.43,
+          "w": 41.07,
+          "x": 53.12,
+          "y": 0.89
+        },
+        {
+          "h": 28.57,
+          "w": 19.64,
+          "x": 0,
+          "y": 51.34
+        },
+        {
+          "h": 11.61,
+          "w": 10.71,
+          "x": 56.25,
+          "y": 41.96
+        },
+        {
+          "h": 12.5,
+          "w": 7.59,
+          "x": 41.07,
+          "y": 70.98
+        }
+      ],
+      "_id": "6a51194b6824e8b27ee91070",
+      "createdAt": "2026-07-10T16:09:47.220Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "imageUrl": "/uploads/image-1783700674323-700370820.jpg",
+      "crop": "Tomato Leaf",
+      "disease": "Early Blight",
+      "confidence": 16.4,
+      "severity": "High",
+      "affectedArea": "29.7%",
+      "detectionTimeMs": 137,
+      "quantumMetrics": {
+        "qubitFidelity": 94.19,
+        "entanglementEntropy": 0.77,
+        "stateCoherence": 90.26,
+        "optimizationGain": "+14.0%"
+      },
+      "treatmentDetails": {
+        "chemical": "Spray protectant fungicides containing Chlorothalonil, Mancozeb, or Difenoconazole at first sign of spotting.",
+        "organic": "Apply organic copper fungicides, copper octanoate, or Serenade Garden Disease Control. Prune lower leaves to prevent soil splash.",
+        "fertilizer": "Utilize high-potassium organic fertilizer to strengthen crop cellular structures. Restrict high-nitrogen applications.",
+        "recoveryTime": "10 - 14 Days",
+        "prevention": "Implement a 3-year crop rotation cycle, space plants for optimal ventilation, and utilize drip irrigation rather than overhead spray."
+      },
+      "spots": [
+        {
+          "h": 16.52,
+          "w": 11.61,
+          "x": 12.5,
+          "y": 20.54
+        },
+        {
+          "h": 14.29,
+          "w": 8.93,
+          "x": 30.8,
+          "y": 7.14
+        },
+        {
+          "h": 10.27,
+          "w": 14.73,
+          "x": 58.04,
+          "y": 57.59
+        },
+        {
+          "h": 5.8,
+          "w": 12.95,
+          "x": 44.2,
+          "y": 56.25
+        },
+        {
+          "h": 7.14,
+          "w": 9.82,
+          "x": 33.93,
+          "y": 0
+        },
+        {
+          "h": 9.38,
+          "w": 6.7,
+          "x": 33.93,
+          "y": 60.71
+        }
+      ],
+      "_id": "6a511cc26824e8b27ee91076",
+      "createdAt": "2026-07-10T16:24:34.612Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "imageUrl": "/uploads/image-1783700702483-292277070.jpg",
+      "crop": "Peach Leaf",
+      "disease": "Healthy Plant",
+      "confidence": 60.6,
+      "severity": "Low",
+      "affectedArea": "0.0%",
+      "detectionTimeMs": 149,
+      "quantumMetrics": {
+        "qubitFidelity": 97.69,
+        "entanglementEntropy": 0.79,
+        "stateCoherence": 94.06,
+        "optimizationGain": "+19.3%"
+      },
+      "treatmentDetails": {
+        "chemical": "None needed. Avoid pesticide or fungicide applications to protect beneficial insects.",
+        "organic": "No treatment required. Continue standard organic mulching and compost maintenance.",
+        "fertilizer": "Maintain routine balanced NPK (e.g. 10-10-10) or seaweed extract applications.",
+        "recoveryTime": "0 Days (Optimal Health)",
+        "prevention": "Monitor weather updates to schedule prophylactic protective sprays and inspect crops weekly."
+      },
+      "spots": [],
+      "_id": "6a511cde6824e8b27ee91078",
+      "createdAt": "2026-07-10T16:25:02.756Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "imageUrl": "/uploads/image-1783706994422-616012575.jpg",
+      "crop": "Tomato Leaf",
+      "disease": "Late Blight",
+      "confidence": 46.1,
+      "severity": "High",
+      "affectedArea": "29.7%",
+      "detectionTimeMs": 144,
+      "quantumMetrics": {
+        "qubitFidelity": 92.77,
+        "entanglementEntropy": 0.93,
+        "stateCoherence": 96.47,
+        "optimizationGain": "+13.4%"
+      },
+      "treatmentDetails": {
+        "chemical": "Apply systemic fungicides such as Metalaxyl, Mefenoxam, or Cymoxanil mixed with protectant fungicides.",
+        "organic": "Use early preventative copper-based sprays. Spray compost tea weekly to foster beneficial foliar microbes.",
+        "fertilizer": "Use a balanced slow-release NPK mix with added calcium to harden plant cell walls.",
+        "recoveryTime": "14 - 21 Days",
+        "prevention": "Plant certified disease-free seed tubers, grow resistant potato varieties, and quickly destroy volunteer potato plants."
+      },
+      "spots": [
+        {
+          "h": 22.77,
+          "w": 17.86,
+          "x": 57.59,
+          "y": 4.46
+        },
+        {
+          "h": 15.18,
+          "w": 13.84,
+          "x": 39.73,
+          "y": 14.29
+        },
+        {
+          "h": 10.71,
+          "w": 10.71,
+          "x": 78.57,
+          "y": 1.79
+        },
+        {
+          "h": 5.8,
+          "w": 9.82,
+          "x": 20.98,
+          "y": 21.43
+        },
+        {
+          "h": 4.46,
+          "w": 11.16,
+          "x": 34.82,
+          "y": 51.34
+        },
+        {
+          "h": 4.46,
+          "w": 6.25,
+          "x": 28.57,
+          "y": 44.2
+        }
+      ],
+      "_id": "6a5135781959bf149c639af0",
+      "createdAt": "2026-07-10T18:10:00.931Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "imageUrl": "/uploads/image-1783707039087-610573816.jpg",
+      "crop": "Pepper Bell Leaf",
+      "disease": "Bacterial Spot",
+      "confidence": 15.7,
+      "severity": "High",
+      "affectedArea": "29.7%",
+      "detectionTimeMs": 141,
+      "quantumMetrics": {
+        "qubitFidelity": 97.3,
+        "entanglementEntropy": 0.91,
+        "stateCoherence": 97.08,
+        "optimizationGain": "+19.4%"
+      },
+      "treatmentDetails": {
+        "chemical": "Apply protectant chemical fungicides containing Chlorothalonil or Azoxystrobin.",
+        "organic": "Apply Neem oil spray, baking soda solution (3 tbsp per gallon of water), or copper octanoate spray.",
+        "fertilizer": "Phosphorus-rich fertilizer to support root vigor and quick leaf regrowth.",
+        "recoveryTime": "7 - 10 Days",
+        "prevention": "Prune and destroy infected leaves, avoid touching dry foliage, and apply thick mulch to block soil-borne spores."
+      },
+      "spots": [
+        {
+          "h": 38.84,
+          "w": 31.25,
+          "x": 25,
+          "y": 50.45
+        },
+        {
+          "h": 39.29,
+          "w": 44.2,
+          "x": 4.46,
+          "y": 0.45
+        },
+        {
+          "h": 21.43,
+          "w": 41.07,
+          "x": 53.12,
+          "y": 0.89
+        },
+        {
+          "h": 28.57,
+          "w": 19.64,
+          "x": 0,
+          "y": 51.34
+        },
+        {
+          "h": 11.61,
+          "w": 10.71,
+          "x": 56.25,
+          "y": 41.96
+        },
+        {
+          "h": 12.5,
+          "w": 7.59,
+          "x": 41.07,
+          "y": 70.98
+        }
+      ],
+      "_id": "6a51359f1959bf149c639af2",
+      "createdAt": "2026-07-10T18:10:39.389Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "imageUrl": "/uploads/image-1784869102105-465899652.jpg",
+      "crop": "Tomato Leaf",
+      "disease": "Late Blight",
+      "confidence": 46.1,
+      "severity": "High",
+      "affectedArea": "29.7%",
+      "detectionTimeMs": 103,
+      "quantumMetrics": {
+        "qubitFidelity": 94.68,
+        "entanglementEntropy": 0.89,
+        "stateCoherence": 94.4,
+        "optimizationGain": "+15.4%"
+      },
+      "treatmentDetails": {
+        "chemical": "Apply systemic fungicides such as Metalaxyl, Mefenoxam, or Cymoxanil mixed with protectant fungicides.",
+        "organic": "Use early preventative copper-based sprays. Spray compost tea weekly to foster beneficial foliar microbes.",
+        "fertilizer": "Use a balanced slow-release NPK mix with added calcium to harden plant cell walls.",
+        "recoveryTime": "14 - 21 Days",
+        "prevention": "Plant certified disease-free seed tubers, grow resistant potato varieties, and quickly destroy volunteer potato plants."
+      },
+      "spots": [
+        {
+          "h": 22.77,
+          "w": 17.86,
+          "x": 57.59,
+          "y": 4.46
+        },
+        {
+          "h": 15.18,
+          "w": 13.84,
+          "x": 39.73,
+          "y": 14.29
+        },
+        {
+          "h": 10.71,
+          "w": 10.71,
+          "x": 78.57,
+          "y": 1.79
+        },
+        {
+          "h": 5.8,
+          "w": 9.82,
+          "x": 20.98,
+          "y": 21.43
+        },
+        {
+          "h": 4.46,
+          "w": 11.16,
+          "x": 34.82,
+          "y": 51.34
+        },
+        {
+          "h": 4.46,
+          "w": 6.25,
+          "x": 28.57,
+          "y": 44.2
+        }
+      ],
+      "_id": "6a62f0f277f6051b1aeaa6e2",
+      "createdAt": "2026-07-24T04:58:26.466Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "imageUrl": "/uploads/image-1784869199081-719558236.jpg",
+      "crop": "Tomato Leaf",
+      "disease": "Late Blight",
+      "confidence": 46.1,
+      "severity": "High",
+      "affectedArea": "29.7%",
+      "detectionTimeMs": 154,
+      "quantumMetrics": {
+        "qubitFidelity": 96.82,
+        "entanglementEntropy": 0.82,
+        "stateCoherence": 94.39,
+        "optimizationGain": "+20.3%"
+      },
+      "treatmentDetails": {
+        "chemical": "Apply systemic fungicides such as Metalaxyl, Mefenoxam, or Cymoxanil mixed with protectant fungicides.",
+        "organic": "Use early preventative copper-based sprays. Spray compost tea weekly to foster beneficial foliar microbes.",
+        "fertilizer": "Use a balanced slow-release NPK mix with added calcium to harden plant cell walls.",
+        "recoveryTime": "14 - 21 Days",
+        "prevention": "Plant certified disease-free seed tubers, grow resistant potato varieties, and quickly destroy volunteer potato plants."
+      },
+      "spots": [
+        {
+          "h": 22.77,
+          "w": 17.86,
+          "x": 57.59,
+          "y": 4.46
+        },
+        {
+          "h": 15.18,
+          "w": 13.84,
+          "x": 39.73,
+          "y": 14.29
+        },
+        {
+          "h": 10.71,
+          "w": 10.71,
+          "x": 78.57,
+          "y": 1.79
+        },
+        {
+          "h": 5.8,
+          "w": 9.82,
+          "x": 20.98,
+          "y": 21.43
+        },
+        {
+          "h": 4.46,
+          "w": 11.16,
+          "x": 34.82,
+          "y": 51.34
+        },
+        {
+          "h": 4.46,
+          "w": 6.25,
+          "x": 28.57,
+          "y": 44.2
+        }
+      ],
+      "_id": "6a62f14f77f6051b1aeaa6e4",
+      "createdAt": "2026-07-24T04:59:59.362Z"
+    }
+  ],
+  "notifications": [
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Banana tree leaf",
+      "message": "Scan detected: Banana Bacterial Wilt (94.8% confidence).",
+      "type": "info",
+      "_id": "6a50c3cc4135592756fa1bf9",
+      "createdAt": "2026-07-10T10:05:00.715Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Banana tree leaf",
+      "message": "Scan detected: Banana Bacterial Wilt (98% confidence).",
+      "type": "info",
+      "_id": "6a50c4aff2ac724735f6bb93",
+      "createdAt": "2026-07-10T10:08:47.753Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato leaf",
+      "message": "Scan detected: Tomato Early Blight (92.2% confidence).",
+      "type": "info",
+      "_id": "6a50c657ed05698f3c88f21a",
+      "createdAt": "2026-07-10T10:15:51.613Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato leaf",
+      "message": "Scan detected: Tomato Early Blight (91% confidence).",
+      "type": "info",
+      "_id": "6a50c718ed05698f3c88f21c",
+      "createdAt": "2026-07-10T10:19:04.535Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato leaf",
+      "message": "Scan detected: Tomato Early Blight (92.8% confidence).",
+      "type": "info",
+      "_id": "6a50ca07ed05698f3c88f21e",
+      "createdAt": "2026-07-10T10:31:35.906Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato leaf",
+      "message": "Great news! Your Tomato leaf plant appears healthy.",
+      "type": "success",
+      "_id": "6a50ca93ed05698f3c88f220",
+      "createdAt": "2026-07-10T10:33:55.746Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Auto-detect",
+      "message": "Great news! Your Auto-detect plant appears healthy.",
+      "type": "success",
+      "_id": "6a50cb5ced05698f3c88f222",
+      "createdAt": "2026-07-10T10:37:16.094Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato Leaf",
+      "message": "Scan detected: Tomato Early Blight (98.2% confidence).",
+      "type": "info",
+      "_id": "6a50cbe33066e1a87c4d9c59",
+      "createdAt": "2026-07-10T10:39:31.046Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Potato Leaf",
+      "message": "Great news! Your Potato Leaf plant appears healthy.",
+      "type": "success",
+      "_id": "6a50cbf83066e1a87c4d9c5b",
+      "createdAt": "2026-07-10T10:39:52.394Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato Leaf",
+      "message": "Scan detected: Tomato Early Blight (94.3% confidence).",
+      "type": "info",
+      "_id": "6a50cc5b3066e1a87c4d9c5d",
+      "createdAt": "2026-07-10T10:41:31.620Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5105be6824e8b27ee91047",
+      "createdAt": "2026-07-10T14:46:22.931Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato Leaf",
+      "message": "Scan detected: Potato Late Blight (87.4% confidence).",
+      "type": "info",
+      "_id": "6a5107bd6824e8b27ee91049",
+      "createdAt": "2026-07-10T14:54:53.670Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a51088c6824e8b27ee9104b",
+      "createdAt": "2026-07-10T14:58:20.083Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Potato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a510f866824e8b27ee9104d",
+      "createdAt": "2026-07-10T15:28:06.892Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Potato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a510fb06824e8b27ee9104f",
+      "createdAt": "2026-07-10T15:28:48.708Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Potato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5110776824e8b27ee91051",
+      "createdAt": "2026-07-10T15:32:07.434Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5111316824e8b27ee91053",
+      "createdAt": "2026-07-10T15:35:13.486Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato Leaf",
+      "message": "Scan detected: Potato Late Blight (80.3% confidence).",
+      "type": "info",
+      "_id": "6a51114b6824e8b27ee91055",
+      "createdAt": "2026-07-10T15:35:39.209Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato Leaf",
+      "message": "Scan detected: Potato Late Blight (89.4% confidence).",
+      "type": "info",
+      "_id": "6a5111656824e8b27ee91057",
+      "createdAt": "2026-07-10T15:36:05.147Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Potato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5112066824e8b27ee91059",
+      "createdAt": "2026-07-10T15:38:46.596Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Potato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5112166824e8b27ee9105b",
+      "createdAt": "2026-07-10T15:39:02.877Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a51134f6824e8b27ee9105d",
+      "createdAt": "2026-07-10T15:44:15.025Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5113606824e8b27ee9105f",
+      "createdAt": "2026-07-10T15:44:32.603Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Potato Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5113786824e8b27ee91061",
+      "createdAt": "2026-07-10T15:44:56.608Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Corn (Maize) Leaf",
+      "message": "ALERT: Severity of Northern Leaf Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5115b06824e8b27ee91063",
+      "createdAt": "2026-07-10T15:54:24.603Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Early Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5115cd6824e8b27ee91065",
+      "createdAt": "2026-07-10T15:54:53.571Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Pepper Bell Leaf",
+      "message": "ALERT: Severity of Bacterial Spot is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5115e26824e8b27ee91067",
+      "createdAt": "2026-07-10T15:55:14.458Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Pepper Bell Leaf",
+      "message": "ALERT: Severity of Bacterial Spot is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5116696824e8b27ee91069",
+      "createdAt": "2026-07-10T15:57:29.530Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5116f36824e8b27ee9106b",
+      "createdAt": "2026-07-10T15:59:47.738Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Pepper Bell Leaf",
+      "message": "ALERT: Severity of Bacterial Spot is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5117066824e8b27ee9106d",
+      "createdAt": "2026-07-10T16:00:06.803Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Peach Leaf",
+      "message": "Great news! Your Peach Leaf plant appears healthy.",
+      "type": "success",
+      "_id": "6a51171a6824e8b27ee9106f",
+      "createdAt": "2026-07-10T16:00:26.885Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Pepper Bell Leaf",
+      "message": "ALERT: Severity of Bacterial Spot is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a51194b6824e8b27ee91071",
+      "createdAt": "2026-07-10T16:09:47.222Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Tomato Leaf",
+      "message": "Scan detected: Leaf Mold (46.6% confidence).",
+      "type": "info",
+      "_id": "6a511c1e6824e8b27ee91073",
+      "createdAt": "2026-07-10T16:21:50.289Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Pepper Bell Leaf",
+      "message": "ALERT: Severity of Bacterial Spot is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a511c426824e8b27ee91075",
+      "createdAt": "2026-07-10T16:22:26.867Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Early Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a511cc26824e8b27ee91077",
+      "createdAt": "2026-07-10T16:24:34.614Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Peach Leaf",
+      "message": "Great news! Your Peach Leaf plant appears healthy.",
+      "type": "success",
+      "_id": "6a511cde6824e8b27ee91079",
+      "createdAt": "2026-07-10T16:25:02.758Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a5135781959bf149c639af1",
+      "createdAt": "2026-07-10T18:10:00.935Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Pepper Bell Leaf",
+      "message": "ALERT: Severity of Bacterial Spot is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a51359f1959bf149c639af3",
+      "createdAt": "2026-07-10T18:10:39.392Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a62f0f277f6051b1aeaa6e3",
+      "createdAt": "2026-07-24T04:58:26.469Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Tomato Leaf",
+      "message": "ALERT: Severity of Late Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a62f14f77f6051b1aeaa6e5",
+      "createdAt": "2026-07-24T04:59:59.365Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Potato Leaf",
+      "message": "Great news! Your Potato Leaf plant appears healthy.",
+      "type": "success",
+      "_id": "6a62f23677f6051b1aeaa6e7",
+      "createdAt": "2026-07-24T05:03:50.806Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "High Risk Warning: Corn (Maize) Leaf",
+      "message": "ALERT: Severity of Northern Leaf Blight is high. Immediate action required.",
+      "type": "warning",
+      "_id": "6a62f26b77f6051b1aeaa6e9",
+      "createdAt": "2026-07-24T05:04:43.627Z"
+    },
+    {
+      "user": "6a50c19e4ab5c58fc29d33c7",
+      "title": "Scan Completed: Strawberry Leaf",
+      "message": "Scan detected: Leaf Scorch (57.9% confidence).",
+      "type": "info",
+      "_id": "6a62f29a77f6051b1aeaa6eb",
+      "createdAt": "2026-07-24T05:05:30.214Z"
+    }
+  ],
+  "diseasedatabases": [
+    {
+      "diseaseId": "early_blight",
+      "crop": "Tomato",
+      "name": "Tomato Early Blight",
+      "scientificName": "Alternaria solani",
+      "symptoms": "Dark spots with concentric rings resembling a target board appear on older leaves first. Leaves turn yellow and drop prematurely.",
+      "prevention": "Implement a 3-year crop rotation cycle, space plants for optimal ventilation, and utilize drip irrigation rather than overhead spray.",
+      "_id": "6a50c1584ab5c58fc29d33bd",
+      "createdAt": "2026-07-10T09:54:32.256Z"
+    },
+    {
+      "diseaseId": "late_blight",
+      "crop": "Potato",
+      "name": "Potato Late Blight",
+      "scientificName": "Phytophthora infestans",
+      "symptoms": "Large, irregular water-soaked spots turn dark brown or black. A white fuzzy mold appears on the leaf undersides in humid conditions.",
+      "prevention": "Plant certified disease-free seed tubers, grow resistant potato varieties, and quickly destroy volunteer potato plants.",
+      "_id": "6a50c1584ab5c58fc29d33be",
+      "createdAt": "2026-07-10T09:54:32.256Z"
+    },
+    {
+      "diseaseId": "leaf_spot",
+      "crop": "Cotton",
+      "name": "Cotton Leaf Spot",
+      "scientificName": "Septoria spp. / Cercospora spp.",
+      "symptoms": "Small circular brown spots with purple margins. Defoliation occurs in severe cases, reducing photosynthesis capacity.",
+      "prevention": "Prune and destroy infected leaves, avoid touching dry foliage, and apply thick mulch to block soil-borne spores.",
+      "_id": "6a50c1584ab5c58fc29d33bf",
+      "createdAt": "2026-07-10T09:54:32.256Z"
+    },
+    {
+      "diseaseId": "powdery_mildew",
+      "crop": "Wheat",
+      "name": "Wheat Powdery Mildew",
+      "scientificName": "Blumeria graminis",
+      "symptoms": "White to light-grey powdery spots or patches coat the leaf surfaces, causing leaves to curl and dry up.",
+      "prevention": "Plant in bright, sunny areas, thin out crop rows to optimize air circulation, and clear surrounding wild grass hosts.",
+      "_id": "6a50c1584ab5c58fc29d33c0",
+      "createdAt": "2026-07-10T09:54:32.256Z"
+    },
+    {
+      "diseaseId": "rust",
+      "crop": "Corn",
+      "name": "Corn Rust",
+      "scientificName": "Puccinia sorghi",
+      "symptoms": "Golden-brown or reddish-orange powdery pustules form on both upper and lower leaf surfaces.",
+      "prevention": "Remove alternative weed hosts, clear crop residues post-harvest, and adjust plant date schedules to avoid humid spore-release periods.",
+      "_id": "6a50c1584ab5c58fc29d33c1",
+      "createdAt": "2026-07-10T09:54:32.256Z"
+    }
+  ],
+  "treatmentdatabases": [
+    {
+      "diseaseId": "early_blight",
+      "organicTreatment": "Apply organic copper fungicides, copper octanoate, or Serenade Garden Disease Control. Prune lower leaves to prevent soil splash.",
+      "chemicalTreatment": "Spray protectant fungicides containing Chlorothalonil, Mancozeb, or Difenoconazole at first sign of spotting.",
+      "fertilizer": "Utilize high-potassium organic fertilizer to strengthen crop cellular structures. Restrict high-nitrogen applications.",
+      "recoveryTime": "10 - 14 Days",
+      "_id": "6a50c1584ab5c58fc29d33c2",
+      "createdAt": "2026-07-10T09:54:32.259Z"
+    },
+    {
+      "diseaseId": "late_blight",
+      "organicTreatment": "Use early preventative copper-based sprays. Spray compost tea weekly to foster beneficial foliar microbes.",
+      "chemicalTreatment": "Apply systemic fungicides such as Metalaxyl, Mefenoxam, or Cymoxanil mixed with protectant fungicides.",
+      "fertilizer": "Use a balanced slow-release NPK mix with added calcium to harden plant cell walls.",
+      "recoveryTime": "14 - 21 Days",
+      "_id": "6a50c1584ab5c58fc29d33c3",
+      "createdAt": "2026-07-10T09:54:32.259Z"
+    },
+    {
+      "diseaseId": "leaf_spot",
+      "organicTreatment": "Apply Neem oil spray, baking soda solution (3 tbsp per gallon of water), or copper octanoate spray.",
+      "chemicalTreatment": "Apply protectant chemical fungicides containing Chlorothalonil or Azoxystrobin.",
+      "fertilizer": "Phosphorus-rich fertilizer to support root vigor and quick leaf regrowth.",
+      "recoveryTime": "7 - 10 Days",
+      "_id": "6a50c1584ab5c58fc29d33c4",
+      "createdAt": "2026-07-10T09:54:32.259Z"
+    },
+    {
+      "diseaseId": "powdery_mildew",
+      "organicTreatment": "Use potassium bicarbonate sprays, diluted milk spray (1:9 ratio with water), or sulfur dusting.",
+      "chemicalTreatment": "Apply systemic chemical fungicides like Triadimefon, Myclobutanil, or Penconazole.",
+      "fertilizer": "Silicon-based foliar supplements to enhance epidermal tissue resistance to fungal penetration.",
+      "recoveryTime": "5 - 7 Days",
+      "_id": "6a50c1584ab5c58fc29d33c5",
+      "createdAt": "2026-07-10T09:54:32.259Z"
+    },
+    {
+      "diseaseId": "rust",
+      "organicTreatment": "Dust with sulfur or spray with neem oil. Select rust-resistant hybrid varieties.",
+      "chemicalTreatment": "Apply chemical fungicides containing Pyraclostrobin, Tebuconazole, or Mancozeb.",
+      "fertilizer": "Apply balanced micronutrient mixes with potassium to rebuild leaf cellular integrity.",
+      "recoveryTime": "10 - 12 Days",
+      "_id": "6a50c1584ab5c58fc29d33c6",
+      "createdAt": "2026-07-10T09:54:32.259Z"
+    }
+  ]
+}

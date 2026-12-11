@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pennylane-qv"
+version = "1.0.0"
+description = "PennyLane Quantum Computing Package for Quantum Vision Agriculture Platform"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Quantum Vision Team"}]
+keywords = ["quantum", "pennylane", "agriculture", "computer-vision", "disease-detection"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "pennylane>=0.45.0",
+    "numpy>=1.21.0",
+]
+
+[project.optional-dependencies]
+lightning = ["pennylane-lightning>=0.45.0"]
+keras = ["tensorflow>=2.10.0"]
+dev = ["pytest>=7.0", "pytest-cov"]
+all = [
+    "pennylane-lightning>=0.45.0",
+    "tensorflow>=2.10.0",
+    "pytest>=7.0",
+    "pytest-cov",
+]
+
+[tool.setuptools.packages.find]
+include = ["pennylane_qv*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
